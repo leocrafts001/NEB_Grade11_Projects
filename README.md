@@ -2,18 +2,19 @@ Number System:
 Convert the decimal number (156.625)₁₀ into Binary, Octal, and Hexadecimal. Show all step-by-step calculations, then perform binary subtraction of (10110)₂ - (01101)₂ using 2's complement.
 
 Solution:
-               (156.625)₁₀
+        (156.625)₁₀
+
      For decimal to binary,
-     For integer part,
-       156 ÷ 2 = 78  with remainder 0
-       78 ÷ 2 = 39  with remainder 0       ^
-       39 ÷ 2 = 19  with remainder 1       |
-       19 ÷ 2 = 9  with remainder 1        |
-        9 ÷ 2 = 4  with remainder 1        |
-        4 ÷ 2 = 2  with remainder 0        |
-        2 ÷ 2 = 1  with remainder 0        |
-        1 ÷ 2 = 0  with remainder 1        |
-                                                
+      For integer part,
+        156 ÷ 2 = 78  with remainder 0
+        78 ÷ 2 = 39  with remainder 0       ^
+        39 ÷ 2 = 19  with remainder 1       |
+        19 ÷ 2 = 9  with remainder 1        |
+        9 ÷ 2 = 4  with remainder 1         |
+        4 ÷ 2 = 2  with remainder 0         |
+        2 ÷ 2 = 1  with remainder 0         |
+        1 ÷ 2 = 0  with remainder 1         |
+                                   
                   ∴ (156.625)₁₀ = (10011100)₂   
 
        For fractional part,
@@ -84,6 +85,7 @@ a) Total marks for the first student (G2).
 b) Result ("PASS" or "FAIL") in H2 if the pass mark in every subject is 35.
 
 Here,
+
           a) Total marks for the first student (G2):
                      =SUM(B2:F2)
 
