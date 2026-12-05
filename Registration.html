@@ -1,0 +1,57 @@
+Web Technology (HTML & CSS):
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+        }
+        form {
+            background-color: white;
+            width: 300px;
+            padding: 20px;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            border-radius: 8px;
+            padding: 8px 16px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+        Full Name:<br>
+        <input type="text" name="fullname"><br><br>
+
+        Roll Number:<br>
+        <input type="text" name="rollno"><br><br>
+
+        Gender:<br>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female<br><br>
+
+        Favorite Subjects:<br>
+        <input type="checkbox" name="sub1" value="Computer"> Computer<br>
+        <input type="checkbox" name="sub2" value="Physics"> Physics<br>
+        <input type="checkbox" name="sub3" value="Math"> Math<br><br>
+
+        Faculty:<br>
+        <select name="faculty">
+            <option value="Science">Science</option>
+            <option value="Management">Management</option>
+        </select><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
